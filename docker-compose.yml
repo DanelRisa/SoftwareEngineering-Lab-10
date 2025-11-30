@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  main-db:
+    image: postgres:15
+    container_name: main-database-container
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=danel
+      - POSTGRES_DB=lab10_main
+    ports:
+      - "5432:5432"
+    volumes:
+      - main_db_data:/var/lib/postgresql/data
+    networks:
+      - lab10-network
+
+  test-db:
+    image: postgres:15
+    container_name: test-database-container
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=danel
+      - POSTGRES_DB=lab10_test
+    ports:
+      - "5433:5432"
+    volumes:
+      - test_db_data:/var/lib/postgresql/data
+    networks:
+      - lab10-network
+
+volumes:
+  main_db_data:
+  test_db_data:
+
+networks:
+  lab10-network:
+    driver: bridge

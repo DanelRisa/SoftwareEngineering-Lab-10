@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+    http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.1.xsd">
+
+    <include file="changes/2025-01-23-10-00-00-create-countries-table.xml" relativeToChangelogFile="true"/>
+    <include file="changes/2025-01-23-10-01-00-create-items-table.xml" relativeToChangelogFile="true"/>
+    <include file="changes/2025-01-23-10-02-00-insert-countries.xml" relativeToChangelogFile="true"/>
+    <include file="changes/2025-01-23-10-03-00-insert-items.xml" relativeToChangelogFile="true"/>
+
+</databaseChangeLog>

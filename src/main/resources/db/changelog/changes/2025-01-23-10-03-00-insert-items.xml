@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+    http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="insert-items" author="danel">
+        <insert tableName="items">
+            <column name="name" value="HP LAPTOP"/>
+            <column name="price" value="1999"/>
+            <column name="quantity" value="150"/>
+            <column name="manufacturer_id" value="1"/>
+        </insert>
+        <insert tableName="items">
+            <column name="name" value="Xiaomi 15T"/>
+            <column name="price" value="791139"/>
+            <column name="quantity" value="1300"/>
+            <column name="manufacturer_id" value="5"/>
+        </insert>
+        <insert tableName="items">
+            <column name="name" value="Huawei laptop trash"/>
+            <column name="price" value="120330"/>
+            <column name="quantity" value="303"/>
+            <column name="manufacturer_id" value="3"/>
+        </insert>
+        <insert tableName="items">
+            <column name="name" value="Huawei phone trash"/>
+            <column name="price" value="599"/>
+            <column name="quantity" value="80"/>
+            <column name="manufacturer_id" value="4"/>
+        </insert>
+        <insert tableName="items">
+            <column name="name" value="Xiaomi Pad 7 Pro"/>
+            <column name="price" value="2922229"/>
+            <column name="quantity" value="122250"/>
+            <column name="manufacturer_id" value="2"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>
